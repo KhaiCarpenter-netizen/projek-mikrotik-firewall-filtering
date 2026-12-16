@@ -9,5 +9,5 @@
 ## 📌 Deskripsi Projek
 Projek ini bertujuan untuk membangun jaringan lokal (LAN) menggunakan MikroTik sekaligus menerapkan pembatasan akses situs web (*website blocking*) menggunakan berbagai metode **Firewall Filter** (Address List, Content, dan Layer-7 Protocol).
 
-<img width="327" height="272" alt="image" src="https://github.com/user-attachments/assets/8e1223d2-8f8b-464c-9d57-0d1e8d8f4ed6" />
+<img width="681" height="328" alt="image" src="https://github.com/user-attachments/assets/e682db1c-00d4-464b-9e36-d861a03300d1" />
 
